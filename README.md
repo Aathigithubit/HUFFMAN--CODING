@@ -6,22 +6,15 @@ To implement Huffman coding to compress the data using Python.
 1. Anaconda - Python 3.7
 
 ## Algorithm:
-### Step1:
-<br>
+Step 1: Read the input string from the user.
 
+Step 2: Count how many times each character occurs (its frequency).
 
-### Step2:
-<br>
+Step 3: Sort the characters by frequency, then repeatedly take the two lowest-frequency nodes and merge them into a new parent node whose frequency is their sum.
 
-### Step3:
-<br>
+Step 4: Repeat Step 3 until only one node (the root of the Huffman tree) is left.
 
-### Step4:
-<br>
-
-### Step5:
-<br>
-
+Step 5: Traverse the tree from the root, assigning 0 for every left branch and 1 for every right branch. The path to each character is its Huffman code. Print the characters with their codes
  
 ## Program:
 
